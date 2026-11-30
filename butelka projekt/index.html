@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <title>Butelka</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="./styles.css">
+
+    <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+</head>
+
+<body>
+
+    <h1>Butelka</h1>
+
+<div class="controls">
+   
+    <button onclick="zmienTlo('#777777')">Szare</button>
+    <button onclick="zmienTlo('#222222')">Ciemnoszare</button>
+    <button onclick="zmienTlo('#f5e6d3')">Beżowe</button>
+    <button onclick="uruchomObrot()">Uruchom obrót</button>
+
+<button onclick="zatrzymajObrot()">Zatrzymaj obrót</button>
+</div>
+
+    <model-viewer
+        id="butelka"
+        src="Butelka.glb"
+        camera-controls
+        auto-rotate
+        rotation-per-second="30deg"
+        shadow-intensity="1"
+        tone-mapping="neutral"
+        exposure="1"
+        ar
+        ar-modes="webxr scene-viewer quick-look">
+
+    </model-viewer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
